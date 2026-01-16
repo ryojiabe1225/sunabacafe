@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>すなばカフェ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Yu Gothic", sans-serif;
+    background: url("background.jpg") no-repeat center center/cover;
+    color: #333;
+}
+
+header {
+    position: relative;
+    height: 260px;
+    background: url("header.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    background: rgba(255,255,255,0.85);
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 28px;
+    letter-spacing: 6px;
+}
+
+section {
+    max-width: 800px; /* 少し狭める */
+    margin: 40px auto 60px auto; /* 下側の余白を調整 */
+    padding: 0 30px; /* 左右の内側余白を広げる */
+}
+
+.title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* トピック */
+.topics {
+    background: rgba(255,255,255,0.85);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.topics li {
+    list-style: none;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+/* メニュー */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.menu-item {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-6px);
+}
+
+.menu-item img {
+    width: 100%;
+    max-width: 100%;
+    height: 140px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.menu-item img:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.menu-item div {
+    padding: 12px;
+    text-align: center;
+}
+
+.menu-item h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.menu-item p {
+    margin: 5px 0 0;
+    color: #777;
+}
+
+/* アクセス */
+.access-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.access-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #444;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+<header>
+    <h1>すなばカフェ</h1>
+</header>
+
+<section>
+    <div class="title">トピック</div>
+    <div class="topics">
+        <ul>
+            <li>2024/01/19　新メニュー追加しました</li>
+            <li>2024/01/12　スタッフ募集しています</li>
+            <li>2024/01/05　デザインリニューアル</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="title">メニュー</div>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="coffee.jpg" alt="オリジナルブレンド">
+            <div>
+                <h3>オリジナルブレンド</h3>
+                <p>¥480</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="icecoffee.jpg" alt="アイスコーヒー">
+            <div>
+                <h3>アイスコーヒー</h3>
+                <p>¥500</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="cream.jpg" alt="クリームソーダ">
+            <div>
+                <h3>クリームソーダ</h3>
+                <p>¥650</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="cake.jpg" alt="ショートケーキ">
+            <div>
+                <h3>ショートケーキ</h3>
+                <p>¥700</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="title">アクセス</div>
+    <div class="access-box">
+        <div class="access-card">
+            <p>📞 000-0000-0000</p>
+            <p>📍 熊本県天草市ポルト</p>
+            <button onclick="location.href='https://maps.google.com'">Google Map</button>
+        </div>
+
+        <div class="access-card">
+            <p>口コミ</p>
+            <p>おいしい ★★★★★</p>
+            <p>やすい ★★★★☆</p>
+            <p>マスターがイケメン ★★★★★</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © sunabacafe since1999
+</footer>
+
+</body>
+</html>
